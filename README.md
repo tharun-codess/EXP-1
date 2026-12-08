@@ -51,6 +51,14 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 12. Repeat the measurements for different input-voltage values and tabulate the readings.
 
 ## CIRCUIT DIAGRAMS
+KVL
+
+
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/39029937-20cd-4189-b22b-b70bc6f5b25a" />
+
+KCL
+
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/8538072e-13b1-4f94-960f-3d3da8a65a06" />
 
 
 ## SIMULATION USING PROTEUS
